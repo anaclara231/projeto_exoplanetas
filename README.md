@@ -3,7 +3,7 @@
 Projeto Aplicado I — Universidade Presbiteriana Mackenzie  
 **Autora:** Ana Clara Ribeiro
 
-[Assista à apresentação da Etapa 4](https://www.youtube.com/watch?v=qmItcPYV-z0)
+**Vídeo** [Assista à apresentação da Etapa 4](https://www.youtube.com/watch?v=qmItcPYV-z0)
 
 ## Sobre o projeto
 
