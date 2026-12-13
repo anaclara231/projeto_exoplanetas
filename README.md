@@ -1,6 +1,7 @@
 # Projeto de exoplanetas
 
 Projeto Aplicado I — Ana Clara Ribeiro
+Link do video: https://www.youtube.com/watch?v=qmItcPYV-z0
 
 ## Objetivo
 Quero estudar candidatos a Super-Terras usando a base K2 da NASA.
